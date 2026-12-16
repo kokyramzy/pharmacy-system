@@ -49,7 +49,7 @@ export default function App() {
       setItems(res.data);
       setError("");
     } catch {
-      setError("مقدرتش أوصل للسيرفر، اتأكدي إن الباك إند شغّال.");
+      setError("مقدرتش أوصل للسيرفر، قم باتأكد إن الباك إند شغّال.");
     } finally {
       setLoading(false);
     }
@@ -76,7 +76,7 @@ export default function App() {
       await loadItems();
       showToast("تمت إضافة الصنف بنجاح");
     } catch {
-      setError("حصلت مشكلة وإحنا بنضيف الصنف.");
+      setError("حدث مشكلة اثناء اضافه الصنف.");
     } finally {
       setSaving(false);
     }
@@ -90,7 +90,7 @@ export default function App() {
       showToast("تم حذف الصنف");
     } catch {
       setToDelete(null);
-      setError("حصلت مشكلة وإحنا بنحذف الصنف.");
+      setError("حدث مشكلة اثناء حذف الصنف.");
     }
   };
 
@@ -115,7 +115,7 @@ export default function App() {
       value: totalValue.toLocaleString("en-US", { maximumFractionDigits: 2 }),
       cls: "c3",
     },
-    { icon: "clock", label: "قاربت على الانتهاء", value: soon, cls: "c4" },
+    { icon: "clock", label: "اقتربت على الانتهاء", value: soon, cls: "c4" },
   ];
 
   return (
@@ -257,7 +257,7 @@ export default function App() {
             <div className="modal-icon"><Icon name="trash" size={22} /></div>
             <h3>حذف الصنف</h3>
             <p>
-              هل أنتِ متأكدة إنك عايزة تحذفي <b>{toDelete.name}</b>؟
+           هل متأكد من الحذف <b>{toDelete.name}</b>؟
               لا يمكن التراجع عن هذا الإجراء.
             </p>
             <div className="modal-actions">
