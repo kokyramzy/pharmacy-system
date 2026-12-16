@@ -1,0 +1,18 @@
+body { font-family: Arial, sans-serif; background: #f4f6f8; margin: 0; }
+.container { max-width: 900px; margin: 30px auto; padding: 0 16px; }
+h1 { text-align: center; }
+.form { display: flex; gap: 8px; flex-wrap: wrap; background: #fff;
+  padding: 16px; border-radius: 10px; }
+.form input { flex: 1; min-width: 140px; padding: 8px; }
+.form button { padding: 8px 20px; background: #2e7d32; color: #fff;
+  border: 0; border-radius: 6px; cursor: pointer; }
+.stats { display: flex; gap: 12px; margin: 16px 0; }
+.card { flex: 1; background: #fff; padding: 12px; border-radius: 10px;
+  text-align: center; display: flex; flex-direction: column; gap: 6px; }
+table { width: 100%; background: #fff; border-collapse: collapse;
+  border-radius: 10px; overflow: hidden; }
+th, td { padding: 10px; border-bottom: 1px solid #eee; text-align: center; }
+th { background: #e8f5e9; }
+.del { background: #c62828; color: #fff; border: 0; padding: 6px 12px;
+  border-radius: 6px; cursor: pointer; }
+.error { color: #c62828; text-align: center; }
